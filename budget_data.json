@@ -1,0 +1,12 @@
+{
+    "income": 5000.0,
+    "fixed_obligations": {
+        "housing": 1500.0,
+        "utilities": 200.0,
+        "transportation": 300.0,
+        "food": 600.0,
+        "other": 100.0
+    },
+    "discretionary_expenses": [],
+    "savings_investments": []
+}
